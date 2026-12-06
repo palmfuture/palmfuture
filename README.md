@@ -1,3 +1,5 @@
+![Banner](./assets/banner.png)
+
 <div align="center">
 
 # 👋 Wisit Srimala
@@ -5,6 +7,8 @@
 **Tinkerer · Self-hoster · Local-AI enthusiast**
 
 I run a small AI lab on the desk next to me, quantize open models in my spare time, and print the parts I need on a 3D printer I can't stop upgrading. Based in Bangkok, Thailand 🇹🇭
+
+🔭 **Currently:** quantizing Qwen4-35B-A3B · running DeepSeek V4 Flash (TP2) on 2× DGX Spark
 
 [![GitHub followers](https://img.shields.io/github/followers/palmfuture?style=for-the-badge&logo=github&label=GitHub)](https://github.com/palmfuture)
 [![Hugging Face](https://img.shields.io/badge/-HuggingFace-F5C518?style=for-the-badge&logo=huggingface&labelColor=1b1b1b)](https://huggingface.co/palmfuture)
@@ -21,7 +25,7 @@ I run a small AI lab on the desk next to me, quantize open models in my spare ti
 - **3D printing** — Bambu Lab A1, PETG preferred, currently printing parts for my own hardware projects.
 - **Building small, boring, reliable tools** — CLIs and utilities that do one thing well (and I use daily).
 
-## 📦 Hugging Face — my main contribution
+## 🤗 Hugging Face — my main contribution
 
 I publish quantized models to **Hugging Face** — collectively **~2M downloads** and counting.
 
@@ -41,11 +45,24 @@ I publish quantized models to **Hugging Face** — collectively **~2M downloads*
 | [Qwen3.8-27B-pi-GPTQ-Int4](https://huggingface.co/palmfuture/Qwen3.8-27B-pi-GPTQ-Int4) | GPTQ-Int4 | 213 | 2 |
 | [DaisyRose-27B-GPTQ-Int4](https://huggingface.co/palmfuture/DaisyRose-27B-GPTQ-Int4) | GPTQ-Int4 | 50 | 0 |
 
+*All-time downloads & likes, refreshed Dec 2026 via the HF API.*
+
 👉 **Full list:** [huggingface.co/palmfuture](https://huggingface.co/palmfuture)
+
+## 🖥️ The lab
+
+| Node | Hardware | What runs there |
+|------|----------|-----------------|
+| spark · spark2 | 2× NVIDIA DGX Spark (GB10) | Large models — DeepSeek V4 Flash on TP2, LLM experiments |
+| cluster | 4× RTX 3060, Ubuntu | Small-to-medium models, batch jobs |
+| dell | Gateway box | rapidproxy, hermes, self-hosted services |
+| Bambu Lab A1 | 3D printer, PETG | Enclosures & parts for the rack |
 
 ## 🔧 Interesting projects
 
-- **[vllm-default-thinking-budget](https://github.com/palmfuture/vllm-default-thinking-budget)** ★2 — Injects a default `thinking_token_budget` and `presence_penalty` into vLLM, fixing the gap where models lose reasoning behavior by default. Shell.
+- **[vllm-default-thinking-budget](https://github.com/palmfuture/vllm-default-thinking-budget)** ★3 — Injects a default `thinking_token_budget` and `presence_penalty` into vLLM, fixing the gap where models lose reasoning behavior by default. Shell.
+- **[qwen3.8-27b-sglang-gptq](https://github.com/palmfuture/qwen3.8-27b-sglang-gptq)** — Serves Qwen3.8-27B-GPTQ-Int4 on SGLang with working MTP speculative decoding (GPTQ/Marlin MTP-head fix). Python.
+- **[dsh-ssh-plugin](https://github.com/palmfuture/dsh-ssh-plugin)** — SSH remote-control plugin for DeepSeek Harness: run commands, copy files, and drive interactive shells on other machines over OpenSSH. JavaScript.
 - More experiments, notes, and one-off utilities land here when they're worth keeping.
 
 ## 🛠️ Tech I work with
@@ -63,7 +80,8 @@ I publish quantized models to **Hugging Face** — collectively **~2M downloads*
 
 <div align="center">
 
-[![GitHub Stats](https://streak-stats.demolab.com/?user=palmfuture&theme=radical&hide_border=true)](https://github.com/palmfuture)
+[![GitHub stats](https://github-readme-stats.vercel.app/api?username=palmfuture&show_icons=true&hide_border=true)](https://github.com/palmfuture)
+[![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=palmfuture&layout=compact&hide_border=true)](https://github.com/palmfuture)
 
 </div>
 
