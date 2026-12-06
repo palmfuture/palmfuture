@@ -63,6 +63,54 @@ def gh_total_stars():
     return sum(int(x) for x in out.stdout.split() if x.strip())
 
 
+def gh_user():
+    out = subprocess.run(
+        ["gh", "api", f"users/{HF_AUTHOR}", "--jq", "{followers, public_repos}"],
+        capture_output=True, text=True, timeout=30,
+    )
+    if out.returncode != 0:
+        raise RuntimeError(f"gh user failed: {out.stderr.strip()}")
+    d = json.loads(out.stdout)
+    return d["followers"], d["public_repos"]
+
+
+def gh_commits_year():
+    out = subprocess.run(
+        ["gh", "api", "graphql", "-f",
+         "query={ user(login:\"" + HF_AUTHOR + "\") { contributionsCollection { totalCommitContributions } } }",
+         "--jq", ".data.user.contributionsCollection.totalCommitContributions"],
+        capture_output=True, text=True, timeout=30,
+    )
+    if out.returncode != 0:
+        raise RuntimeError(f"gh contributions failed: {out.stderr.strip()}")
+    return int(out.stdout.strip())
+
+
+def gh_languages():
+    out = subprocess.run(
+        ["gh", "api", f"users/{HF_AUTHOR}/repos?per_page=100", "--jq", ".[].name"],
+        capture_output=True, text=True, timeout=30,
+    )
+    if out.returncode != 0:
+        raise RuntimeError(f"gh repos failed: {out.stderr.strip()}")
+    totals = {}
+    for name in out.stdout.split():
+        if not name:
+            continue
+        r = subprocess.run(
+            ["gh", "api", f"repos/{HF_AUTHOR}/{name}/languages", "--jq", "to_entries[] | \"\\(.key) \\(.value)\""],
+            capture_output=True, text=True, timeout=30,
+        )
+        if r.returncode != 0:
+            continue
+        for line in r.stdout.splitlines():
+            parts = line.split()
+            if len(parts) == 2:
+                totals[parts[0]] = totals.get(parts[0], 0) + int(parts[1])
+    ranked = sorted(totals.items(), key=lambda kv: kv[1], reverse=True)
+    return ranked
+
+
 def fmt(n):
     return f"{n:,}"
 
@@ -75,10 +123,10 @@ def fmt_short(n):
     return str(n)
 
 
-def render_stats_card(stars, models, downloads, likes):
+def render_stats_card(stars, commits, followers, repos, langs):
     from PIL import Image, ImageDraw, ImageFont
 
-    W, H = 1000, 300
+    W, H = 1000, 360
     img = Image.new("RGB", (W, H))
     px = img.load()
     c0 = (10, 15, 26)
@@ -107,9 +155,9 @@ def render_stats_card(stars, models, downloads, likes):
 
     blocks = [
         ("STARS", str(stars), teal),
-        ("MODELS", str(models), teal),
-        ("DOWNLOADS", fmt_short(downloads), amber),
-        ("LIKES", str(likes), teal),
+        ("COMMITS", fmt_short(commits), amber),
+        ("FOLLOWERS", str(followers), teal),
+        ("REPOS", str(repos), teal),
     ]
     num_f = font(54, bold=True)
     lab_f = font(20)
@@ -120,7 +168,20 @@ def render_stats_card(stars, models, downloads, likes):
         d.text((x, 100), value, font=num_f, fill=(230, 237, 243))
         d.text((x, 172), label, font=lab_f, fill=(139, 148, 158))
         x += 235
-    d.text((70, 240), "refreshed daily 17:00 ICT  ·  huggingface.co/palmfuture", font=foot_f, fill=(110, 120, 135))
+
+    # Top languages stacked bar
+    d.text((70, 225), "TOP LANGUAGES", font=lab_f, fill=(139, 148, 158))
+    total = sum(b for _, b in langs) or 1
+    palette = [teal, amber, (88, 166, 255), (188, 140, 255), (63, 185, 80), (139, 148, 158)]
+    bx, bw, by, bh = 70, 860, 252, 12
+    cx = bx
+    for i, (_, b) in enumerate(langs[:6]):
+        seg = int(bw * b / total)
+        d.rectangle([cx, by, cx + seg, by + bh], fill=palette[i % len(palette)])
+        cx += seg
+    legend = "  ·  ".join(f"{n} {round(100 * b / total)}%" for n, b in langs[:5])
+    d.text((70, 278), legend, font=foot_f, fill=(110, 120, 135))
+    d.text((70, 320), "refreshed daily 17:00 ICT  ·  github.com/palmfuture", font=foot_f, fill=(110, 120, 135))
     img.save(STATS_PATH)
 
 
@@ -177,12 +238,13 @@ def main():
     if readme_changed:
         open(README_PATH, "w", encoding="utf-8").write(text)
 
-    # --- stats card ---
+    # --- stats card (GitHub data only) ---
     card_changed = False
     try:
         import os
         before = open(STATS_PATH, "rb").read() if os.path.exists(STATS_PATH) else None
-        render_stats_card(gh_total_stars(), len(names), totals_dl, totals_likes)
+        followers, repos = gh_user()
+        render_stats_card(gh_total_stars(), gh_commits_year(), followers, repos, gh_languages())
         after = open(STATS_PATH, "rb").read()
         card_changed = before != after
         if card_changed:
