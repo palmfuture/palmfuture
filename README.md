@@ -59,10 +59,10 @@ I publish quantized models to **Hugging Face** — collectively **~2M downloads*
 
 ## 🔧 Interesting projects
 
-- **[Qwen4-35B-A3B-GPTQ-Int4](https://github.com/palmfuture/Qwen4-35B-A3B-GPTQ-Int4)** — Scripts, patches & benchmarks for serving the GPTQ-Int4 build on 4× RTX 3060 12 GB: 500k-token context, 8 concurrent requests, vision + MTP speculative decoding. Python.
+- **[Qwen4-35B-A3B-GPTQ-Int4](https://github.com/palmfuture/Qwen4-35B-A3B-GPTQ-Int4)** ★1 — Scripts, patches & benchmarks for serving the GPTQ-Int4 build on 4× RTX 3060 12 GB: 500k-token context, 8 concurrent requests, vision + MTP speculative decoding. Python.
 - **[vllm-default-thinking-budget](https://github.com/palmfuture/vllm-default-thinking-budget)** ★3 — Injects a default `thinking_token_budget` and `presence_penalty` into vLLM, fixing the gap where models lose reasoning behavior by default. Shell.
-- **[qwen3.8-27b-sglang-gptq](https://github.com/palmfuture/qwen3.8-27b-sglang-gptq)** — Serves Qwen3.8-27B-GPTQ-Int4 on SGLang with working MTP speculative decoding (GPTQ/Marlin MTP-head fix). Python.
-- **[dsh-ssh-plugin](https://github.com/palmfuture/dsh-ssh-plugin)** — SSH remote-control plugin for DeepSeek Harness: run commands, copy files, and drive interactive shells on other machines over OpenSSH. JavaScript.
+- **[qwen3.8-27b-sglang-gptq](https://github.com/palmfuture/qwen3.8-27b-sglang-gptq)** ★0 — Serves Qwen3.8-27B-GPTQ-Int4 on SGLang with working MTP speculative decoding (GPTQ/Marlin MTP-head fix). Python.
+- **[dsh-ssh-plugin](https://github.com/palmfuture/dsh-ssh-plugin)** ★0 — SSH remote-control plugin for DeepSeek Harness: run commands, copy files, and drive interactive shells on other machines over OpenSSH. JavaScript.
 - More experiments, notes, and one-off utilities land here when they're worth keeping.
 
 ## 🛠️ Tech I work with
