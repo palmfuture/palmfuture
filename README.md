@@ -80,7 +80,8 @@ I publish quantized models to **Hugging Face** — collectively **~2M downloads*
 
 <div align="center">
 
-![GitHub stats](./assets/stats.png)
+<img src="./assets/stats.svg" alt="GitHub stats" />
+<img src="./assets/langs.svg" alt="Top languages" />
 
 </div>
 
