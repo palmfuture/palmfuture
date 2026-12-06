@@ -55,7 +55,6 @@ I publish quantized models to **Hugging Face** — collectively **~2M downloads*
 |------|----------|-----------------|
 | spark · spark2 | 2× NVIDIA DGX Spark (GB10) | Large models — DeepSeek V4 Flash on TP2, LLM experiments |
 | cluster | 4× RTX 3060, Ubuntu | Small-to-medium models, batch jobs |
-| dell | Gateway box | rapidproxy, hermes, self-hosted services |
 | Bambu Lab A1 | 3D printer, PETG | Enclosures & parts for the rack |
 
 ## 🔧 Interesting projects
