@@ -8,7 +8,7 @@
 
 I run a small AI lab on the desk next to me, quantize open models in my spare time, and print the parts I need on a 3D printer I can't stop upgrading. Based in Bangkok, Thailand 🇹🇭
 
-🔭 **Currently:** quantizing Qwen4-35B-A3B · running DeepSeek V4 Flash (TP2) on 2× DGX Spark
+🔭 **Currently:** quantizing Qwen4-35B-A3B · serving DeepSeek V4.1 Flash 1017, GLM 5.3 Flash & Inkling Small 2 (lineup rotates per task)
 
 [![GitHub followers](https://img.shields.io/github/followers/palmfuture?style=for-the-badge&logo=github&label=GitHub)](https://github.com/palmfuture)
 [![Hugging Face](https://img.shields.io/badge/-HuggingFace-F5C518?style=for-the-badge&logo=huggingface&labelColor=1b1b1b)](https://huggingface.co/palmfuture)
@@ -19,7 +19,7 @@ I run a small AI lab on the desk next to me, quantize open models in my spare ti
 
 ## 🧠 What I'm into
 
-- **Running LLMs locally** — I operate a 2× DGX Spark build running DeepSeek V4 Flash (TP2), and I care about squeezing maximum tokens/sec per watt.
+- **Running LLMs locally** — I operate a 2× DGX Spark build plus a 4× RTX 3060 cluster, serving a task-dependent lineup — DeepSeek V4.1 Flash 1017, GLM 5.3 Flash, Inkling Small 2 — and I care about squeezing maximum tokens/sec per watt.
 - **Quantization & model packaging** — I take open weights and repackage them into GPTQ / FP8 / NVFP4 formats that actually run well on consumer & edge hardware.
 - **Self-hosting & infrastructure** — Docker, Nginx, Go services, and glue code that makes small clusters behave.
 - **3D printing** — Bambu Lab A1, PETG preferred, currently printing parts for my own hardware projects.
@@ -53,7 +53,7 @@ I publish quantized models to **Hugging Face** — collectively **~2M downloads*
 
 | Node | Hardware | What runs there |
 |------|----------|-----------------|
-| spark · spark2 | 2× NVIDIA DGX Spark (GB10) | Large models — DeepSeek V4 Flash on TP2, LLM experiments |
+| spark · spark2 | 2× NVIDIA DGX Spark (GB10) | Large models & LLM experiments — model lineup rotates per task |
 | cluster | 4× RTX 3060, Ubuntu | Small-to-medium models, batch jobs |
 | Bambu Lab A1 | 3D printer, PETG | Enclosures & parts for the rack |
 
