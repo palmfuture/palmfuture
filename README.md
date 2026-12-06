@@ -80,8 +80,7 @@ I publish quantized models to **Hugging Face** — collectively **~2M downloads*
 
 <div align="center">
 
-[![GitHub stats](https://github-readme-stats.vercel.app/api?username=palmfuture&show_icons=true&hide_border=true)](https://github.com/palmfuture)
-[![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=palmfuture&layout=compact&hide_border=true)](https://github.com/palmfuture)
+![GitHub stats](./assets/stats.png)
 
 </div>
 
