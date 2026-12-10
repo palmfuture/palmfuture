@@ -44,6 +44,8 @@ I publish quantized models to **Hugging Face** — collectively **~2M downloads*
 | [gemma-4-12B-it-NVFP4A16](https://huggingface.co/palmfuture/gemma-4-12B-it-NVFP4A16) | NVFP4-A16 | 307 | 0 |
 | [Qwen3.8-27B-pi-GPTQ-Int4](https://huggingface.co/palmfuture/Qwen3.8-27B-pi-GPTQ-Int4) | GPTQ-Int4 | 222 | 2 |
 | [DaisyRose-27B-GPTQ-Int4](https://huggingface.co/palmfuture/DaisyRose-27B-GPTQ-Int4) | GPTQ-Int4 | 51 | 0 |
+| [Qwen4-35B-A3B-EXL3-4.0bpw](https://huggingface.co/palmfuture/Qwen4-35B-A3B-EXL3-4.0bpw) | EXL3-4.0bpw | 0 | 0 |
+| [Qwen4-35B-A3B-EXL3-3.5bpw](https://huggingface.co/palmfuture/Qwen4-35B-A3B-EXL3-3.5bpw) | EXL3-3.5bpw | 0 | 0 |
 
 *All-time downloads & likes, refreshed Dec 2026 via the HF API.*
 
