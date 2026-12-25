@@ -31,21 +31,21 @@ I publish quantized models to **Hugging Face** — collectively **~2M downloads*
 
 | Model | Format | Downloads | Likes |
 |-------|--------|----------:|------:|
-| [Qwen3.6-35B-A3B-GPTQ-Int4](https://huggingface.co/palmfuture/Qwen3.6-35B-A3B-GPTQ-Int4) | GPTQ-Int4 | **1,912,638** | **32** |
+| [Qwen3.6-35B-A3B-GPTQ-Int4](https://huggingface.co/palmfuture/Qwen3.6-35B-A3B-GPTQ-Int4) | GPTQ-Int4 | **1,913,724** | **32** |
 | [Qwen3.6-27B-GPTQ-Int4](https://huggingface.co/palmfuture/Qwen3.6-27B-GPTQ-Int4) | GPTQ-Int4 | 59,688 | 2 |
-| [Qwen3.8-27B-GPTQ-Int4](https://huggingface.co/palmfuture/Qwen3.8-27B-GPTQ-Int4) | GPTQ-Int4 | 22,775 | 7 |
-| [Ornith-1.0-35B-NVFP4A16](https://huggingface.co/palmfuture/Ornith-1.0-35B-NVFP4A16) | NVFP4-A16 | 8,891 | 2 |
-| [Nex-N2-mini-NVFP4A16](https://huggingface.co/palmfuture/Nex-N2-mini-NVFP4A16) | NVFP4-A16 | 3,358 | 0 |
-| [gemma-4-12B-it-INT4-W4A16](https://huggingface.co/palmfuture/gemma-4-12B-it-INT4-W4A16) | INT4-W4A16 | 1,581 | 0 |
-| [gemma-4-12B-it-FP8](https://huggingface.co/palmfuture/gemma-4-12B-it-FP8) | FP8 | 939 | 1 |
-| [Nex-N2-mini-GPTQ-Int4](https://huggingface.co/palmfuture/Nex-N2-mini-GPTQ-Int4) | GPTQ-Int4 | 831 | 0 |
-| [Qwen4-35B-A3B-GPTQ-Int4](https://huggingface.co/palmfuture/Qwen4-35B-A3B-GPTQ-Int4) | GPTQ-Int4 | 3,029 | 8 |
-| [Qwen-AgentWorld-35B-A3B-NVFP4A16](https://huggingface.co/palmfuture/Qwen-AgentWorld-35B-A3B-NVFP4A16) | NVFP4-A16 | 477 | 0 |
-| [gemma-4-12B-it-NVFP4A16](https://huggingface.co/palmfuture/gemma-4-12B-it-NVFP4A16) | NVFP4-A16 | 313 | 0 |
-| [Qwen3.8-27B-pi-GPTQ-Int4](https://huggingface.co/palmfuture/Qwen3.8-27B-pi-GPTQ-Int4) | GPTQ-Int4 | 246 | 2 |
-| [DaisyRose-27B-GPTQ-Int4](https://huggingface.co/palmfuture/DaisyRose-27B-GPTQ-Int4) | GPTQ-Int4 | 66 | 0 |
-| [Qwen4-35B-A3B-EXL3-4.0bpw](https://huggingface.co/palmfuture/Qwen4-35B-A3B-EXL3-4.0bpw) | EXL3-4.0bpw | 80 | 1 |
-| [Qwen4-35B-A3B-EXL3-3.5bpw](https://huggingface.co/palmfuture/Qwen4-35B-A3B-EXL3-3.5bpw) | EXL3-3.5bpw | 49 | 0 |
+| [Qwen3.8-27B-GPTQ-Int4](https://huggingface.co/palmfuture/Qwen3.8-27B-GPTQ-Int4) | GPTQ-Int4 | 22,780 | 7 |
+| [Ornith-1.0-35B-NVFP4A16](https://huggingface.co/palmfuture/Ornith-1.0-35B-NVFP4A16) | NVFP4-A16 | 8,894 | 2 |
+| [Nex-N2-mini-NVFP4A16](https://huggingface.co/palmfuture/Nex-N2-mini-NVFP4A16) | NVFP4-A16 | 3,360 | 0 |
+| [gemma-4-12B-it-INT4-W4A16](https://huggingface.co/palmfuture/gemma-4-12B-it-INT4-W4A16) | INT4-W4A16 | 1,582 | 0 |
+| [gemma-4-12B-it-FP8](https://huggingface.co/palmfuture/gemma-4-12B-it-FP8) | FP8 | 940 | 1 |
+| [Nex-N2-mini-GPTQ-Int4](https://huggingface.co/palmfuture/Nex-N2-mini-GPTQ-Int4) | GPTQ-Int4 | 832 | 0 |
+| [Qwen4-35B-A3B-GPTQ-Int4](https://huggingface.co/palmfuture/Qwen4-35B-A3B-GPTQ-Int4) | GPTQ-Int4 | 3,115 | 7 |
+| [Qwen-AgentWorld-35B-A3B-NVFP4A16](https://huggingface.co/palmfuture/Qwen-AgentWorld-35B-A3B-NVFP4A16) | NVFP4-A16 | 479 | 0 |
+| [gemma-4-12B-it-NVFP4A16](https://huggingface.co/palmfuture/gemma-4-12B-it-NVFP4A16) | NVFP4-A16 | 315 | 0 |
+| [Qwen3.8-27B-pi-GPTQ-Int4](https://huggingface.co/palmfuture/Qwen3.8-27B-pi-GPTQ-Int4) | GPTQ-Int4 | 249 | 2 |
+| [DaisyRose-27B-GPTQ-Int4](https://huggingface.co/palmfuture/DaisyRose-27B-GPTQ-Int4) | GPTQ-Int4 | 67 | 0 |
+| [Qwen4-35B-A3B-EXL3-4.0bpw](https://huggingface.co/palmfuture/Qwen4-35B-A3B-EXL3-4.0bpw) | EXL3-4.0bpw | 83 | 1 |
+| [Qwen4-35B-A3B-EXL3-3.5bpw](https://huggingface.co/palmfuture/Qwen4-35B-A3B-EXL3-3.5bpw) | EXL3-3.5bpw | 51 | 0 |
 
 *All-time downloads & likes, refreshed Dec 2026 via the HF API.*
 
