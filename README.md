@@ -46,6 +46,10 @@ I publish quantized models to **Hugging Face** — collectively **~2M downloads*
 | [DaisyRose-27B-GPTQ-Int4](https://huggingface.co/palmfuture/DaisyRose-27B-GPTQ-Int4) | GPTQ-Int4 | 72 | 0 |
 | [Qwen4-35B-A3B-EXL3-4.0bpw](https://huggingface.co/palmfuture/Qwen4-35B-A3B-EXL3-4.0bpw) | EXL3-4.0bpw | 91 | 1 |
 | [Qwen4-35B-A3B-EXL3-3.5bpw](https://huggingface.co/palmfuture/Qwen4-35B-A3B-EXL3-3.5bpw) | EXL3-3.5bpw | 56 | 0 |
+| [paxa-poopeyasr-50m-S4X-RPQ-v1.1-2.5bpw](https://huggingface.co/palmfuture/paxa-poopeyasr-50m-S4X-RPQ-v1.1-2.5bpw) | S4X-RPQ-2.5bpw | 0 | 0 |
+| [paxa-poopeyasr-50m-S4X-RPQ-v1.1-3.0bpw](https://huggingface.co/palmfuture/paxa-poopeyasr-50m-S4X-RPQ-v1.1-3.0bpw) | S4X-RPQ-3.0bpw | 0 | 0 |
+| [paxa-poopeyasr-50m-S4X-RPQ-v1.1-3.5bpw](https://huggingface.co/palmfuture/paxa-poopeyasr-50m-S4X-RPQ-v1.1-3.5bpw) | S4X-RPQ-3.5bpw | 0 | 0 |
+| [paxa-poopeyasr-50m-S4X-RPQ-v1.1-4.0bpw](https://huggingface.co/palmfuture/paxa-poopeyasr-50m-S4X-RPQ-v1.1-4.0bpw) | S4X-RPQ-4.0bpw | 0 | 0 |
 
 *All-time downloads & likes, refreshed Dec 2026 via the HF API.*
 
